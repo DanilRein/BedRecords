@@ -1,15 +1,15 @@
 {
   "type": "single",
   "title": "Название релиза",
-  "artist": "Имя артиста",
+  "artist": "Zahar Usenko",
   "date": "2026-12-01",
   "cover": "",
   "links": {
-    "spotify": "",
+    "spotify": "https://open.spotify.com/artist/2m24I5jZv345kcQstL8yzh",
     "apple": "",
     "youtube": "",
     "soundcloud": "",
     "yandex": ""
   },
-  "player": "none"
+  "player": "spotify"
 }
