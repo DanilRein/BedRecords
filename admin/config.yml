@@ -1,0 +1,125 @@
+# =========================================================
+#  Настройки админки Decap CMS для сайта Bed Records
+#  Перед публикацией замените ВАШ-GITHUB/РЕПОЗИТОРИЙ ниже.
+# =========================================================
+
+backend:
+  name: github
+  repo: DanilRein/BedRecords
+  branch: main
+  commit_messages:
+    update: "Обновлено: {{collection}} / {{slug}}"
+    uploadMedia: "Загружен файл {{path}}"
+
+locale: ru
+publish_mode: simple
+logo_url: /assets/logo-full.jpg
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: site
+    label: "Контент сайта"
+    editor:
+      preview: false
+    files:
+
+      # ---------- Последний релиз ----------
+      - name: release
+        label: "Последний релиз (Главная)"
+        file: content/release.json
+        fields:
+          - label: "Тип"
+            name: type
+            widget: select
+            default: single
+            options:
+              - { label: "Сингл", value: single }
+              - { label: "EP", value: ep }
+              - { label: "Альбом", value: album }
+          - { label: "Название", name: title, widget: string }
+          - { label: "Артист", name: artist, widget: string }
+          - label: "Дата выхода"
+            name: date
+            widget: datetime
+            format: "YYYY-MM-DD"
+            date_format: "DD.MM.YYYY"
+            time_format: false
+            picker_utc: true
+            required: false
+          - label: "Обложка"
+            name: cover
+            widget: image
+            required: false
+            hint: "Квадратная картинка, лучше от 1000×1000 px (JPG или PNG)"
+            choose_url: false
+          - label: "Ссылки на площадки"
+            name: links
+            widget: object
+            collapsed: false
+            hint: "Вставьте полные ссылки (https://…). Пустые поля на сайте не показываются."
+            fields:
+              - { label: "Spotify", name: spotify, widget: string, required: false }
+              - { label: "Apple Music", name: apple, widget: string, required: false }
+              - { label: "YouTube", name: youtube, widget: string, required: false }
+              - { label: "SoundCloud", name: soundcloud, widget: string, required: false }
+              - { label: "Яндекс Музыка", name: yandex, widget: string, required: false }
+          - label: "Встроенный плеер"
+            name: player
+            widget: select
+            default: none
+            hint: "Плеер строится из ссылки на эту площадку, указанной выше"
+            options:
+              - { label: "Не показывать", value: none }
+              - { label: "Spotify", value: spotify }
+              - { label: "YouTube", value: youtube }
+
+      # ---------- О лейбле ----------
+      - name: about
+        label: "О лейбле"
+        file: content/about.json
+        fields:
+          - label: "Описание — русский"
+            name: text_ru
+            widget: markdown
+            modes: [rich_text]
+            buttons: [bold, italic, link]
+            editor_components: []
+            hint: "Пустая строка между абзацами = новый абзац. Первый абзац на сайте выделяется крупнее."
+          - label: "Описание — English"
+            name: text_en
+            widget: markdown
+            modes: [rich_text]
+            buttons: [bold, italic, link]
+            editor_components: []
+            required: false
+          - label: "Описание — Polski"
+            name: text_pl
+            widget: markdown
+            modes: [rich_text]
+            buttons: [bold, italic, link]
+            editor_components: []
+            required: false
+          - label: "Карточки под описанием"
+            name: values
+            widget: list
+            label_singular: "карточку"
+            summary: "{{fields.title_ru}}"
+            required: false
+            fields:
+              - { label: "Заголовок — русский", name: title_ru, widget: string }
+              - { label: "Текст — русский", name: text_ru, widget: text }
+              - { label: "Заголовок — English", name: title_en, widget: string, required: false }
+              - { label: "Текст — English", name: text_en, widget: text, required: false }
+              - { label: "Заголовок — Polski", name: title_pl, widget: string, required: false }
+              - { label: "Текст — Polski", name: text_pl, widget: text, required: false }
+
+      # ---------- Контакты ----------
+      - name: contacts
+        label: "Контакты"
+        file: content/contacts.json
+        fields:
+          - { label: "Instagram (ник без @)", name: instagram, widget: string, required: false, hint: "Например: bedrecords" }
+          - { label: "Telegram (ник без @)", name: telegram, widget: string, required: false, hint: "Например: bedrecords" }
+          - { label: "Почта для сотрудничества", name: email, widget: string, required: false }

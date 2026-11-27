@@ -1,0 +1,15 @@
+{
+  "type": "single",
+  "title": "Название релиза",
+  "artist": "Имя артиста",
+  "date": "2026-12-01",
+  "cover": "",
+  "links": {
+    "spotify": "",
+    "apple": "",
+    "youtube": "",
+    "soundcloud": "",
+    "yandex": ""
+  },
+  "player": "none"
+}

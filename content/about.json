@@ -1,0 +1,25 @@
+{
+  "text_ru": "Bed Records — независимый лейбл, рождённый в спальне и выросший в нечто большее.\n\nЗдесь будет описание лейбла: история, идея, люди и музыка, которую мы выпускаем.\n\nМы ищем честный звук и артистов, которым есть что сказать.",
+  "text_en": "Bed Records is an independent label born in a bedroom and grown into something bigger.\n\nThe label description goes here: the story, the idea, the people and the music we release.\n\nWe look for honest sound and artists who have something to say.",
+  "text_pl": "Bed Records to niezależna wytwórnia, która narodziła się w sypialni i wyrosła w coś większego.\n\nTutaj pojawi się opis wytwórni: historia, idea, ludzie i muzyka, którą wydajemy.\n\nSzukamy szczerego brzmienia i artystów, którzy mają coś do powiedzenia.",
+  "values": [
+    {
+      "title_ru": "Звук", "title_en": "Sound", "title_pl": "Brzmienie",
+      "text_ru": "Внимание к каждой детали — от демо до мастера.",
+      "text_en": "Attention to every detail — from demo to master.",
+      "text_pl": "Dbałość o każdy szczegół — od dema do mastera."
+    },
+    {
+      "title_ru": "Артисты", "title_en": "Artists", "title_pl": "Artyści",
+      "text_ru": "Свобода творчества и поддержка на каждом этапе.",
+      "text_en": "Creative freedom and support at every stage.",
+      "text_pl": "Wolność twórcza i wsparcie na każdym etapie."
+    },
+    {
+      "title_ru": "Независимость", "title_en": "Independence", "title_pl": "Niezależność",
+      "text_ru": "Никаких компромиссов — только музыка, в которую мы верим.",
+      "text_en": "No compromises — only music we believe in.",
+      "text_pl": "Bez kompromisów — tylko muzyka, w którą wierzymy."
+    }
+  ]
+}
