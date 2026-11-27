@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Bed Records</title>
+  <meta name="description" content="Contact Bed Records.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="meta.contact">
+
+  <div class="curtain" aria-hidden="true"></div>
+
+  <div class="bg" aria-hidden="true">
+    <div class="blob blob--red"></div>
+    <div class="blob blob--grey"></div>
+    <div class="blob blob--dark"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner glass">
+      <a href="index.html" class="header__logo" aria-label="Bed Records"><img src="assets/logo.png" alt="Bed Records"></a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">О лейбле</a>
+        <a href="contact.html" class="nav__link is-active" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="header__right">
+        <div class="lang" role="group" aria-label="Language">
+          <span class="lang__pill"></span>
+          <button class="lang__btn" data-lang="ru">RU</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+          <button class="lang__btn" data-lang="pl">PL</button>
+        </div>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="contact.eyebrow">Контакты</span>
+        <h1 class="title reveal" style="--d:.1s" data-i18n-html="contact.heading">Давайте <span class="accent">создавать</span> вместе</h1>
+        <p class="lead reveal" style="--d:.2s" data-i18n="contact.lead">Открыты к сотрудничеству.</p>
+      </div>
+    </section>
+
+    <section style="padding-bottom: clamp(60px, 9vw, 120px)">
+      <!--
+        ╔══════════════════════════════════════════════╗
+        ║  КОНТАКТЫ — замените ссылки и почту ниже     ║
+        ║  (а также в футере каждой страницы)          ║
+        ╚══════════════════════════════════════════════╝
+      -->
+      <div class="container contacts">
+        <a href="https://instagram.com/bedrecords" data-contact-link="instagram" target="_blank" rel="noopener" class="contact-card glass reveal" style="--d:.05s">
+          <div class="contact-card__top">
+            <span class="contact-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <span class="contact-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+          <div>
+            <p class="contact-card__label" data-i18n="contact.ig">Новости и закулисье</p>
+            <p class="contact-card__value" data-contact-text="instagram">@bedrecords</p>
+          </div>
+        </a>
+
+        <a href="https://t.me/bedrecords" data-contact-link="telegram" target="_blank" rel="noopener" class="contact-card glass reveal" style="--d:.15s">
+          <div class="contact-card__top">
+            <span class="contact-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l6 2.2 2.3 6.5 3.4-4.1 5 3.7z"/><path d="m8.5 14 13-9.5"/></svg></span>
+            <span class="contact-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+          <div>
+            <p class="contact-card__label" data-i18n="contact.tg">Быстрая связь</p>
+            <p class="contact-card__value" data-contact-text="telegram">t.me/bedrecords</p>
+          </div>
+        </a>
+
+        <div class="contact-card contact-card--wide glass reveal" style="--d:.25s">
+          <div class="contact-card__top">
+            <span class="contact-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+          </div>
+          <div class="mail-row">
+            <div>
+              <p class="contact-card__label" data-i18n="contact.mail">Почта для сотрудничества</p>
+              <p class="contact-card__value" data-contact-text="email">booking@bedrecords.com</p>
+            </div>
+            <div class="mail-row__actions">
+              <a href="mailto:booking@bedrecords.com" data-contact-link="email" class="btn btn--red">
+                <span data-i18n="contact.write">Написать</span>
+                <span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+              <button class="btn" data-copy="booking@bedrecords.com">
+                <span data-i18n="contact.copy">Скопировать</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img class="footer__logo" src="assets/logo.png" alt="Bed Records">
+      <span>© <span data-year></span> Bed Records. <span data-i18n="footer.rights">Все права защищены.</span></span>
+      <div class="footer__socials">
+        <a href="https://instagram.com/bedrecords" data-contact-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://t.me/bedrecords" data-contact-link="telegram" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l6 2.2 2.3 6.5 3.4-4.1 5 3.7z"/><path d="m8.5 14 13-9.5"/></svg></a>
+        <a href="mailto:booking@bedrecords.com" data-contact-link="email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast glass" role="status" aria-live="polite"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/content.js"></script>
+</body>
+</html>

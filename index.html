@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bed Records</title>
+  <meta name="description" content="Bed Records — independent music label.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="meta.home">
+
+  <div class="curtain" aria-hidden="true"></div>
+
+  <div class="bg" aria-hidden="true">
+    <div class="blob blob--red"></div>
+    <div class="blob blob--grey"></div>
+    <div class="blob blob--dark"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner glass">
+      <a href="index.html" class="header__logo" aria-label="Bed Records"><img src="assets/logo.png" alt="Bed Records"></a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link is-active" data-i18n="nav.home">Главная</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">О лейбле</a>
+        <a href="contact.html" class="nav__link" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="header__right">
+        <div class="lang" role="group" aria-label="Language">
+          <span class="lang__pill"></span>
+          <button class="lang__btn" data-lang="ru">RU</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+          <button class="lang__btn" data-lang="pl">PL</button>
+        </div>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__window glass reveal">
+          <span class="eyebrow" data-i18n="hero.eyebrow">Независимый музыкальный лейбл</span>
+          <h1 style="margin:0"><img class="hero__logo" src="assets/logo.png" alt="Bed Records"></h1>
+          <p class="lead" data-i18n="hero.lead">Музыка, которую слушают с закрытыми глазами.</p>
+          <div class="hero__actions">
+            <a href="#release" class="btn btn--red">
+              <span data-i18n="hero.cta.release">Последний релиз</span>
+              <span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+            <a href="contact.html" class="btn">
+              <span data-i18n="hero.cta.contact">Сотрудничество</span>
+              <span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span data-i18n="scroll">Листайте</span>
+        <span class="scroll-hint__line"></span>
+      </div>
+    </section>
+
+    <!-- ============ LATEST RELEASE ============ -->
+    <section class="section" id="release" style="padding-top:40px">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="release.eyebrow">Новое</span>
+            <h2 class="title" data-i18n="release.heading">Последний релиз</h2>
+          </div>
+        </div>
+
+        <!-- Содержимое релиза задаётся в админке (/admin) и хранится в content/release.json -->
+        <article class="release glass reveal" style="--d:.1s">
+          <div class="release__art">
+            <div class="release__vinyl" aria-hidden="true"></div>
+            <div class="release__cover" data-release="cover">
+              <div class="cover-placeholder"><img src="assets/logo.png" alt=""></div>
+            </div>
+          </div>
+
+          <div class="release__meta">
+            <span class="release__type" data-release="type" data-i18n="release.type">Сингл</span>
+            <h3 class="release__title" data-release="title">Название релиза</h3>
+            <p class="release__artist" data-release="artist">Имя артиста</p>
+            <p class="release__date"><span data-i18n="release.date">Дата выхода:</span> <b data-release="date">01.12.2026</b></p>
+
+            <div class="release__links" data-release="links"></div>
+
+            <div class="release__embed" data-release="player"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img class="footer__logo" src="assets/logo.png" alt="Bed Records">
+      <span>© <span data-year></span> Bed Records. <span data-i18n="footer.rights">Все права защищены.</span></span>
+      <div class="footer__socials">
+        <a href="https://instagram.com/bedrecords" data-contact-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://t.me/bedrecords" data-contact-link="telegram" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l6 2.2 2.3 6.5 3.4-4.1 5 3.7z"/><path d="m8.5 14 13-9.5"/></svg></a>
+        <a href="mailto:booking@bedrecords.com" data-contact-link="email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/content.js"></script>
+</body>
+</html>
