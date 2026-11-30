@@ -175,6 +175,22 @@
   }, { threshold: 0.15, rootMargin: "0px 0px -60px 0px" });
   document.querySelectorAll(".reveal, .release").forEach((el) => io.observe(el));
 
+  // blocks that were jumped over (anchor link, restored scroll on reload) — show them too
+  let revealQueued = false;
+  function revealPassed() {
+    revealQueued = false;
+    document.querySelectorAll(".reveal:not(.is-visible), .release:not(.is-visible)").forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight) {
+        el.classList.add("is-visible");
+        io.unobserve(el);
+      }
+    });
+  }
+  window.addEventListener("scroll", () => {
+    if (!revealQueued) { revealQueued = true; requestAnimationFrame(revealPassed); }
+  }, { passive: true });
+  window.addEventListener("load", revealPassed);
+
   /* ---------- Background parallax ---------- */
   const blobs = document.querySelectorAll(".blob");
   if (!reduceMotion && blobs.length) {

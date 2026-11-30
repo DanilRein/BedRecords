@@ -61,7 +61,13 @@
         if (d) a.href = d.href;
         else a.style.display = "none";
       });
-      $$(`[data-contact-text="${k}"]`).forEach((el) => { if (d) el.textContent = d.text; });
+      $$(`[data-contact-text="${k}"]`).forEach((el) => {
+        if (d) el.textContent = d.text;
+        else {
+          const card = el.closest(".contact-card");
+          if (card) card.style.display = "none";
+        }
+      });
     });
     if (mail) $$("[data-copy]").forEach((b) => { b.dataset.copy = mail; });
   }
@@ -141,7 +147,9 @@
     const values = Array.isArray(a.values) ? a.values : [];
     LANGS.forEach((l) => {
       const dict = window.I18N[l];
-      if (a["text_" + l]) dict["about.text"] = markdown(a["text_" + l]);
+      // empty translation → fall back to Russian text from the admin
+      const text = String(a["text_" + l] || "").trim() || String(a.text_ru || "").trim();
+      if (text) dict["about.text"] = markdown(text);
       values.forEach((v, i) => {
         dict[`about.value.${i}.title`] = v["title_" + l] || v.title_ru || "";
         dict[`about.value.${i}.text`] = v["text_" + l] || v.text_ru || "";

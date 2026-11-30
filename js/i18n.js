@@ -20,7 +20,6 @@ window.I18N = {
     "hero.lead": "Музыка, которую слушают с закрытыми глазами.",
     "hero.cta.release": "Последний релиз",
     "hero.cta.contact": "Сотрудничество",
-    "scroll": "Листайте",
 
     "release.eyebrow": "Новое",
     "release.heading": "Последний релиз",
@@ -37,7 +36,7 @@ window.I18N = {
     /* ↓ Описание лейбла. Каждый <p> — отдельный абзац. */
     "about.text":
       "<p>Bed Records — независимый лейбл, рождённый в спальне и выросший в нечто большее.</p>" +
-      "<p>Здесь будет описание лейбла: история, идея, люди и музыка, которую мы выпускаем. Замените этот текст на свой в файле js/i18n.js.</p>" +
+      "<p>Здесь будет описание лейбла: история, идея, люди и музыка, которую мы выпускаем. Текст меняется в админке (/admin).</p>" +
       "<p>Мы ищем честный звук и артистов, которым есть что сказать.</p>",
     "about.v1.title": "Звук",
     "about.v1.text": "Внимание к каждой детали — от демо до мастера.",
@@ -73,7 +72,6 @@ window.I18N = {
     "hero.lead": "Music you listen to with your eyes closed.",
     "hero.cta.release": "Latest release",
     "hero.cta.contact": "Collaborate",
-    "scroll": "Scroll",
 
     "release.eyebrow": "New",
     "release.heading": "Latest release",
@@ -89,7 +87,7 @@ window.I18N = {
     "about.side": "Who we are",
     "about.text":
       "<p>Bed Records is an independent label born in a bedroom and grown into something bigger.</p>" +
-      "<p>The label description goes here: the story, the idea, the people and the music we release. Replace this text with your own in js/i18n.js.</p>" +
+      "<p>The label description goes here: the story, the idea, the people and the music we release. The text is edited in the admin panel (/admin).</p>" +
       "<p>We look for honest sound and artists who have something to say.</p>",
     "about.v1.title": "Sound",
     "about.v1.text": "Attention to every detail — from demo to master.",
@@ -125,7 +123,6 @@ window.I18N = {
     "hero.lead": "Muzyka, której słucha się z zamkniętymi oczami.",
     "hero.cta.release": "Najnowsze wydanie",
     "hero.cta.contact": "Współpraca",
-    "scroll": "Przewiń",
 
     "release.eyebrow": "Nowość",
     "release.heading": "Najnowsze wydanie",
@@ -141,7 +138,7 @@ window.I18N = {
     "about.side": "Kim jesteśmy",
     "about.text":
       "<p>Bed Records to niezależna wytwórnia, która narodziła się w sypialni i wyrosła w coś większego.</p>" +
-      "<p>Tutaj pojawi się opis wytwórni: historia, idea, ludzie i muzyka, którą wydajemy. Zastąp ten tekst własnym w pliku js/i18n.js.</p>" +
+      "<p>Tutaj pojawi się opis wytwórni: historia, idea, ludzie i muzyka, którą wydajemy. Tekst edytuje się w panelu administracyjnym (/admin).</p>" +
       "<p>Szukamy szczerego brzmienia i artystów, którzy mają coś do powiedzenia.</p>",
     "about.v1.title": "Brzmienie",
     "about.v1.text": "Dbałość o każdy szczegół — od dema do mastera.",
